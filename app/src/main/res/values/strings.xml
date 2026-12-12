@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">OneTweak</string>
+    <string name="tab_modules">Modules</string>
+    <string name="tab_tweaks">Tweaks</string>
+    <string name="search_modules_hint">Search Good Lock modules…</string>
+    <string name="filter_compatible_only">Show only compatible with my phone</string>
+    <string name="installed_modules_header">Installed Modules</string>
+    <string name="available_modules_header">Available to Install</string>
+    <string name="action_launch">Open</string>
+    <string name="action_install">Get APK</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="shizuku_request_permission">Request Permission</string>
+    <string name="shizuku_open_app">Open Shizuku</string>
+    <string name="shizuku_get_app">Get Shizuku</string>
+    <string name="reset_all_tweaks">Reset All Tweaks</string>
+    <string name="reset_refresh_rate">Reset to Default</string>
+    <string name="cd_device_banner_bg">OneTweak abstract sapphire header artwork</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_refresh_status">Refresh device and module status</string>
+</resources>

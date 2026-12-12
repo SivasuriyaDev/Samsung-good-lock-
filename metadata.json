@@ -1,0 +1,6 @@
+{
+  "name": "OneTweak",
+  "description": "All-in-one Samsung One UI Good Lock module launcher and Shizuku no-root system tweaker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

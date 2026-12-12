@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Targeted package visibility on Android 11–16 without QUERY_ALL_PACKAGES -->
+    <queries>
+        <!-- Shizuku Manager -->
+        <package android:name="moe.shizuku.privileged.api" />
+
+        <!-- Samsung Good Lock Core & Official Modules -->
+        <package android:name="com.samsung.android.goodlock" />
+        <package android:name="com.samsung.android.qstuner" />
+        <package android:name="com.samsung.android.themepark" />
+        <package android:name="com.samsung.android.app.homestar" />
+        <package android:name="com.samsung.systemui.lockstar" />
+        <package android:name="com.samsung.android.wonderland.wallpaper" />
+        <package android:name="com.samsung.android.soundassistant" />
+        <package android:name="com.samsung.android.sidegesturepad" />
+        <package android:name="com.android.samsung.utilityapp" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Shizuku Binder Provider -->
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    </application>
+
+</manifest>
